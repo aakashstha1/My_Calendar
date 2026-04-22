@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ne" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="नेपाली पात्रो — विक्रम सम्वत् (Bikram Sambat) Calendar"
+    />
+    <title>परिवार उत्सव पात्रो</title>
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ── Loading Screen ─────────────────────────────────── -->
+    <div id="loader" aria-live="polite" role="status">
+      <div class="spinner" aria-hidden="true"></div>
+      <span>पात्रो लोड हुँदैछ…</span>
+    </div>
+
+    <!-- ── App ────────────────────────────────────────────── -->
+    <main id="app" class="hidden" aria-label="नेपाली पात्रो">
+      <!-- Page Title -->
+      <div class="page-title">
+        <h1>परिवार उत्सव पात्रो</h1>
+        <p>विक्रम सम्वत् · Bikram Sambat</p>
+      </div>
+
+      <!-- Calendar Card -->
+      <div class="calendar-card" role="region" aria-label="पात्रो">
+        <!-- ── Header: Navigation + Month/Year ────────────── -->
+        <header class="cal-header">
+          <!-- Month navigation row -->
+          <div class="nav-row">
+            <!-- Previous Month -->
+            <button id="btn-prev" class="btn-nav" aria-label="अघिल्लो महिना">
+              <svg viewBox="0 0 24 24">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+
+            <!-- Month + Year Display -->
+            <div class="month-display" aria-live="polite">
+              <span id="current-month" class="month-name">बैशाख</span>
+              <span id="current-year" class="year-num">२०८२</span>
+            </div>
+
+            <!-- Next Month -->
+            <button id="btn-next" class="btn-nav" aria-label="अर्को महिना">
+              <svg viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Quick jump: year + month selects + today button -->
+          <div class="quick-jump" role="group" aria-label="सिधा जानुहोस्">
+            <select
+              id="year-select"
+              class="jump-select"
+              aria-label="वर्ष छान्नुहोस्"
+            ></select>
+            <select
+              id="month-select"
+              class="jump-select"
+              aria-label="महिना छान्नुहोस्"
+            ></select>
+            <button
+              id="btn-today"
+              class="btn-today"
+              aria-label="आजकै दिनमा जानुहोस्"
+            >
+              आज
+            </button>
+          </div>
+        </header>
+
+        <!-- ── Weekday Labels ──────────────────────────────── -->
+        <div id="weekday-row" role="row" aria-label="हप्ताका दिनहरू"></div>
+
+        <!-- ── Calendar Day Grid ───────────────────────────── -->
+        <div id="calendar-grid" role="grid" aria-label="महिनाका दिनहरू"></div>
+
+        <!-- ── Footer: Selected info + Event list ─────────── -->
+        <footer class="cal-footer">
+          <!-- Selected day info (shown on click) -->
+          <div
+            id="selected-info"
+            aria-live="polite"
+            aria-label="छानिएको दिनको जानकारी"
+          >
+            <!-- Populated by JS on day click -->
+          </div>
+
+          <!-- Monthly event list -->
+          <div class="event-panel" aria-label="यस महिनाका चाडपर्वहरू">
+            <h3>चाडपर्व / उत्सवहरू</h3>
+            <div id="event-list"></div>
+          </div>
+        </footer>
+      </div>
+      <!-- /.calendar-card -->
+    </main>
+    <!-- /#app -->
+
+    <!-- App JS -->
+    <script src="app.js"></script>
+  </body>
+</html>

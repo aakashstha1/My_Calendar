@@ -1,0 +1,655 @@
+{
+  "2079": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 4,
+      "startAD": "2022-04-14",
+      "events": {}
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 31,
+      "startDay": 0,
+      "startAD": "2022-05-15",
+      "events": {}
+    },
+    "3": {
+      "month": "असार",
+      "days": 32,
+      "startDay": 3,
+      "startAD": "2022-06-15",
+      "events": {}
+    },
+    "4": {
+      "month": "साउन",
+      "days": 31,
+      "startDay": 0,
+      "startAD": "2022-07-17",
+      "events": {}
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 3,
+      "startAD": "2022-08-17",
+      "events": {}
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 31,
+      "startDay": 6,
+      "startAD": "2022-09-17",
+      "events": {}
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 2,
+      "startAD": "2022-10-18",
+      "events": {}
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 29,
+      "startDay": 4,
+      "startAD": "2022-11-17",
+      "events": {}
+    },
+    "9": {
+      "month": "पुष",
+      "days": 30,
+      "startDay": 5,
+      "startAD": "2022-12-16",
+      "events": {}
+    },
+    "10": {
+      "month": "माघ",
+      "days": 29,
+      "startDay": 0,
+      "startAD": "2023-01-15",
+      "events": {}
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2023-02-13",
+      "events": {}
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 3,
+      "startAD": "2023-03-15",
+      "events": {}
+    }
+  },
+  "2080": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 5,
+      "startAD": "2023-04-14",
+      "events": {}
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 32,
+      "startDay": 1,
+      "startAD": "2023-05-15",
+      "events": {}
+    },
+    "3": {
+      "month": "असार",
+      "days": 31,
+      "startDay": 5,
+      "startAD": "2023-06-16",
+      "events": {}
+    },
+    "4": {
+      "month": "साउन",
+      "days": 32,
+      "startDay": 1,
+      "startAD": "2023-07-17",
+      "events": {}
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 5,
+      "startAD": "2023-08-18",
+      "events": {}
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2023-09-18",
+      "events": {}
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 3,
+      "startAD": "2023-10-18",
+      "events": {}
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 30,
+      "startDay": 5,
+      "startAD": "2023-11-17",
+      "events": {}
+    },
+    "9": {
+      "month": "पुष",
+      "days": 29,
+      "startDay": 0,
+      "startAD": "2023-12-17",
+      "events": {}
+    },
+    "10": {
+      "month": "माघ",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2024-01-15",
+      "events": {}
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 3,
+      "startAD": "2024-02-14",
+      "events": {}
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 5,
+      "startAD": "2024-03-15",
+      "events": {}
+    }
+  },
+  "2081": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 6,
+      "startAD": "2024-04-13",
+      "events": {
+        "1": "नेपाली नयाँ वर्ष",
+        "15": "पूर्णिमा"
+      }
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 31,
+      "startDay": 2,
+      "startAD": "2024-05-14",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "3": {
+      "month": "असार",
+      "days": 32,
+      "startDay": 5,
+      "startAD": "2024-06-14",
+      "events": {
+        "16": "राष्ट्रिय धान दिवस",
+        "15": "पूर्णिमा"
+      }
+    },
+    "4": {
+      "month": "साउन",
+      "days": 32,
+      "startDay": 2,
+      "startAD": "2024-07-16",
+      "events": {
+        "18": "जनै पूर्णिमा / रक्षाबन्धन",
+        "15": "पूर्णिमा"
+      }
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 6,
+      "startAD": "2024-08-17",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 30,
+      "startDay": 2,
+      "startAD": "2024-09-17",
+      "events": {
+        "6": "घटस्थापना",
+        "16": "विजया दशमी",
+        "17": "एकादशी"
+      }
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2024-10-17",
+      "events": {
+        "1": "लक्ष्मी पूजा",
+        "3": "भाइटीका",
+        "15": "पूर्णिमा"
+      }
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2024-11-16",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "9": {
+      "month": "पुष",
+      "days": 29,
+      "startDay": 1,
+      "startAD": "2024-12-16",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "10": {
+      "month": "माघ",
+      "days": 30,
+      "startDay": 2,
+      "startAD": "2025-01-14",
+      "events": {
+        "1": "माघे संक्रान्ति",
+        "15": "पूर्णिमा"
+      }
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2025-02-13",
+      "events": {
+        "15": "होली (हिमाली)",
+        "17": "होली (तराई)"
+      }
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2025-03-15",
+      "events": {
+        "8": "रामनवमी",
+        "15": "पूर्णिमा"
+      }
+    }
+  },
+  "2082": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 1,
+      "startAD": "2025-04-14",
+      "events": {
+        "1": "नेपाली नयाँ वर्ष २०८२",
+        "15": "पूर्णिमा"
+      }
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 32,
+      "startDay": 4,
+      "startAD": "2025-05-15",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "3": {
+      "month": "असार",
+      "days": 31,
+      "startDay": 1,
+      "startAD": "2025-06-16",
+      "events": {
+        "16": "राष्ट्रिय धान दिवस"
+      }
+    },
+    "4": {
+      "month": "साउन",
+      "days": 32,
+      "startDay": 4,
+      "startAD": "2025-07-17",
+      "events": {
+        "15": "जनै पूर्णिमा / रक्षाबन्धन"
+      }
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 1,
+      "startAD": "2025-08-18",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2025-09-18",
+      "events": {
+        "1": "घटस्थापना",
+        "10": "विजया दशमी",
+        "15": "कोजाग्रत पूर्णिमा"
+      }
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2025-10-18",
+      "events": {
+        "3": "लक्ष्मी पूजा",
+        "5": "भाइटीका",
+        "15": "पूर्णिमा"
+      }
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2025-11-17",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "9": {
+      "month": "पुष",
+      "days": 29,
+      "startDay": 3,
+      "startAD": "2025-12-17",
+      "events": {
+        "11": "एकादशी",
+        "15": "पूर्णिमा"
+      }
+    },
+    "10": {
+      "month": "माघ",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2026-01-15",
+      "events": {
+        "1": "माघे संक्रान्ति",
+        "15": "पूर्णिमा"
+      }
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2026-02-14",
+      "events": {
+        "3": "महाशिवरात्रि",
+        "13": "होली (हिमाली)",
+        "14": "होली (तराई)"
+      }
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2026-03-16",
+      "events": {
+        "8": "रामनवमी",
+        "15": "पूर्णिमा"
+      }
+    }
+  },
+  "2083": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 2,
+      "startAD": "2026-04-14",
+      "events": {
+        "11": "💕 Suraz & Aastha",
+        "14": "🎂 Sushila Shrestha"
+      }
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 31,
+      "startDay": 5,
+      "startAD": "2026-05-15",
+      "events": {
+        "19": "🎂 Aastha Shrestha"
+      }
+    },
+    "3": {
+      "month": "असार",
+      "days": 32,
+      "startDay": 1,
+      "startAD": "2026-06-15",
+      "events": {
+        "6": "🎂 Aakanshya & Sushan"
+      }
+    },
+    "4": {
+      "month": "साउन",
+      "days": 31,
+      "startDay": 5,
+      "startAD": "2026-07-17",
+      "events": {
+        "22": "🎂 Yamuna Shrestha"
+      }
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 1,
+      "startAD": "2026-08-17",
+      "events": {
+        "6": "🎂 Ganga Shrestha",
+        "9": "🎂 Lokendra Shrestha",
+        "18": "🎂 Bhim Shrestha"
+      }
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2026-09-17",
+      "events": {
+        "11": "🎂 Hemu Shrestha",
+        "12": "🎂 Saurab Shrestha"
+      }
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2026-10-17",
+      "events": {
+        "10": "🎂 Sujana Shrestha"
+      }
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2026-11-16",
+      "events": {
+        "5": "💕 Lokendra & Yamuna",
+        "6": "🎂 Prince Shrestha",
+        "27": "🎂 Roman SHrestha"
+      }
+    },
+    "9": {
+      "month": "पुष",
+      "days": 29,
+      "startDay": 3,
+      "startAD": "2026-12-16",
+      "events": {
+        "7": "🎂 Romisha Shrestha",
+        "8": "🎂 Aakash Shrestha"
+      }
+    },
+    "10": {
+      "month": "माघ",
+      "days": 30,
+      "startDay": 4,
+      "startAD": "2027-01-14",
+      "events": {
+        "6": "🎂 Salokya Shrestha",
+        "22": "💕 Bhim & Hemu"
+      }
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 6,
+      "startAD": "2027-02-13",
+      "events": {
+        "15": "🎂 Suraz Shrestha",
+        "21": "🎂 Sujan Shrestha"
+      }
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 1,
+      "startAD": "2027-03-15",
+      "events": {}
+    }
+  },
+  "2084": {
+    "1": {
+      "month": "बैशाख",
+      "days": 31,
+      "startDay": 3,
+      "startAD": "2027-04-14",
+      "events": {
+        "11": "💕 Suraz & Aastha",
+        "14": "🎂 Sushila Shrestha"
+      }
+    },
+    "2": {
+      "month": "जेठ",
+      "days": 31,
+      "startDay": 6,
+      "startAD": "2027-05-15",
+      "events": {
+        "19": "🎂 Aastha Shrestha"
+      }
+    },
+    "3": {
+      "month": "असार",
+      "days": 32,
+      "startDay": 2,
+      "startAD": "2027-06-15",
+      "events": {
+        "6": "🎂 Aakanshya & Sushan"
+      }
+    },
+    "4": {
+      "month": "साउन",
+      "days": 31,
+      "startDay": 6,
+      "startAD": "2027-07-17",
+      "events": {
+        "22": "🎂 Yamuna Shrestha"
+      }
+    },
+    "5": {
+      "month": "भदौ",
+      "days": 31,
+      "startDay": 2,
+      "startAD": "2027-08-17",
+      "events": {
+        "6": "🎂 Ganga Shrestha",
+        "9": "🎂 Lokendra Shrestha",
+        "18": "🎂 Bhim Shrestha"
+      }
+    },
+    "6": {
+      "month": "आश्विन",
+      "days": 30,
+      "startDay": 5,
+      "startAD": "2027-09-17",
+      "events": {
+        "11": "🎂 Hemu Shrestha",
+        "12": "🎂 Saurab Shrestha"
+      }
+    },
+    "7": {
+      "month": "कार्तिक",
+      "days": 30,
+      "startDay": 0,
+      "startAD": "2027-10-17",
+      "events": {
+        "10": "🎂 Sujana Shrestha"
+      }
+    },
+    "8": {
+      "month": "मंसिर",
+      "days": 30,
+      "startDay": 2,
+      "startAD": "2027-11-16",
+      "events": {
+        "5": "💕 Lokendra & Yamuna",
+        "6": "🎂 Prince Shrestha",
+        "27": "🎂 Roman SHrestha"
+      }
+    },
+    "9": {
+      "month": "पुष",
+      "days": 29,
+      "startDay": 4,
+      "startAD": "2027-12-16",
+      "events": {
+        "7": "🎂 Romisha Shrestha",
+        "8": "🎂 Aakash Shrestha"
+      }
+    },
+    "10": {
+      "month": "माघ",
+      "days": 30,
+      "startDay": 5,
+      "startAD": "2028-01-14",
+      "events": {
+        "6": "🎂 Salokya Shrestha",
+        "22": "💕 Bhim & Hemu"
+      }
+    },
+    "11": {
+      "month": "फागुन",
+      "days": 30,
+      "startDay": 0,
+      "startAD": "2028-02-13",
+      "events": {
+        "15": "🎂 Suraz Shrestha",
+        "21": "🎂 Sujan Shrestha"
+      }
+    },
+    "12": {
+      "month": "चैत",
+      "days": 30,
+      "startDay": 2,
+      "startAD": "2028-03-14",
+      "events": {}
+    }
+  }
+}
