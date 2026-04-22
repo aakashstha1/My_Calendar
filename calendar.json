@@ -425,8 +425,7 @@
       "startDay": 2,
       "startAD": "2026-04-14",
       "events": {
-        "11": "💕 Suraz & Aastha",
-        "14": "🎂 Sushila Shrestha"
+        "11": "💕 Suraz & Aastha"
       }
     },
     "2": {
@@ -435,7 +434,8 @@
       "startDay": 5,
       "startAD": "2026-05-15",
       "events": {
-        "19": "🎂 Aastha Shrestha"
+        "5": "🎂 Sushila Shrestha",
+        "8": "🎂 Aastha Shrestha"
       }
     },
     "3": {
@@ -553,7 +553,8 @@
       "startDay": 6,
       "startAD": "2027-05-15",
       "events": {
-        "19": "🎂 Aastha Shrestha"
+        "5": "🎂 Aastha Shrestha",
+        "8": "🎂 Aastha Shrestha"
       }
     },
     "3": {
